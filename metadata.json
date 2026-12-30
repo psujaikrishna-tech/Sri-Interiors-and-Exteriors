@@ -1,0 +1,6 @@
+{
+  "name": "Sree Interior & Exterior's",
+  "description": "3D architectural flagship website for Sree Interior & Exterior's — interior and exterior design studio in Chennai, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
